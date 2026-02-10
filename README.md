@@ -55,7 +55,7 @@ Follow these steps to run the project locally:
 ### 1. Clone the repository
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/EstivenZDev/HelpDeskPro-.git
 cd nombre-del-proyecto
 npm install
 ```
